@@ -1,0 +1,5 @@
+#!/bin/sh
+
+# TODO: add flash cmds
+# fastboot \
+#  flash loader ${ANDROID_BUILD_TOP}/device/rockchip/kylin/vendor_partitions/loader.bin \
