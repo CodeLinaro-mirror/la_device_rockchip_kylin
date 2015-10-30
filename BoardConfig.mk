@@ -17,6 +17,9 @@
 # Select the SoC
 $(call set_soc, rockchip, rk3036)
 
+# Add wifi controlller
+$(call add_peripheral, rockchip, wifi/ap6212)
+
 BOARD_SYSTEMIMAGE_PARTITION_SIZE := 268435456
 BOARD_USERDATAIMAGE_PARTITION_SIZE := 134217728
 BOARD_CACHEIMAGE_PARTITION_SIZE := 268435456
