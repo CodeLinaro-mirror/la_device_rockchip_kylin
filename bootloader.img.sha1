@@ -1,0 +1,6 @@
+# This file contains a history of sha-1 hashes of the bootloader.img
+# file.  The version string must equal the version reported by
+# fastboot.  When the .img file is updated, you must add its hash and
+# the version number it reports to this file.
+
+aafaaed24d3efcc662d8c292937153b1f2b4443c RK3036_BOOTLOADER_V1

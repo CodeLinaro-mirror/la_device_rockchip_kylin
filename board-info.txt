@@ -1,1 +1,2 @@
 board=RK3036
+version-bootloader=RK3036_BOOTLOADER_V1
