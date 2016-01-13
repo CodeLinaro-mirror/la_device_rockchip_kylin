@@ -18,8 +18,22 @@ $(call inherit-product, device/generic/brillo/brillo_base.mk)
 
 PRODUCT_NAME := kylin
 PRODUCT_BRAND := Brillo
-
 PRODUCT_DEVICE := kylin
+
+# Clean up this.
+soc_name := rk3036
+
+PRODUCT_COPY_FILES += \
+  device/rockchip/kylin/init.rk3036.rc:root/init.rk3036.rc \
+  system/core/rootdir/init.usb.rc:root/init.usb.rc \
+  system/core/rootdir/ueventd.rc:root/ueventd.rc \
+
+PRODUCT_COPY_FILES += \
+    device/rockchip/kylin/fstab:root/fstab.${soc_name} \
+    device/rockchip/kylin/provision-device:provision-device
+
+# Must be defined at the end of the file
+$(call add_device_packages)
 
 # TODO: Install kylin-specific config file for weaved.
 # PRODUCT_COPY_FILES += \

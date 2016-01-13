@@ -14,21 +14,33 @@
 # limitations under the License.
 #
 
-# Select the SoC
-$(call set_soc, rockchip, rk3036)
+# Arm32 device.
+TARGET_ARCH := arm
+TARGET_ARCH_VARIANT := armv7-a
+TARGET_CPU_VARIANT := generic
+TARGET_CPU_ABI := armeabi-v7a
+TARGET_CPU_ABI2 := armeabi
 
+TARGET_NO_BOOTLOADER := false
+TARGET_NO_KERNEL := false
+
+BOARD_KERNEL_CMDLINE := console=ttyS2,115200n8 androidboot.console=ttyS2 androidboot.hardware=rk3036 earlyprintk selinux=enforcing
+
+# Set up the local kernel.
+TARGET_KERNEL_ARCH := $(TARGET_ARCH)
+TARGET_KERNEL_SRC := hardware/bsp/kernel/common/v4.1
+TARGET_KERNEL_DEFCONFIG := rk3036_kylin_defconfig
+TARGET_KERNEL_CONFIGS := device/rockchip/kylin/soc/soc.kconf
+TARGET_KERNEL_DTB := rk3036-kylin.dtb
+TARGET_KERNEL_DTB_APPEND := true
+
+TARGET_BOARD_INFO_FILE := device/rockchip/kylin/board-info.txt
+
+TARGET_USERIMAGES_USE_EXT4 := true
+BOARD_CACHEIMAGE_FILE_SYSTEM_TYPE := ext4
+BOARD_FLASH_BLOCK_SIZE := 131072
 BOARD_SYSTEMIMAGE_PARTITION_SIZE := 268435456
 BOARD_USERDATAIMAGE_PARTITION_SIZE := 134217728
 BOARD_CACHEIMAGE_PARTITION_SIZE := 268435456
 
-TARGET_BOARD_INFO_FILE := device/rockchip/kylin/board-info.txt
-
-PRODUCT_COPY_FILES += \
-    device/rockchip/kylin/fstab:root/fstab.${soc_name} \
-    device/rockchip/kylin/provision-device:provision-device
-
-BOARD_SEPOLICY_DIRS += \
-    device/rockchip/kylin/sepolicy
-
-# Must be defined at the end of the file
-$(call add_device_packages)
+BOARD_SEPOLICY_DIRS += device/rockchip/kylin/sepolicy
