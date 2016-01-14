@@ -29,12 +29,17 @@ PRODUCT_COPY_FILES += \
   system/core/rootdir/ueventd.rc:root/ueventd.rc \
 
 PRODUCT_COPY_FILES += \
-    device/rockchip/kylin/fstab:root/fstab.${soc_name} \
-    device/rockchip/kylin/provision-device:provision-device
+  device/rockchip/kylin/fstab:root/fstab.${soc_name} \
+  device/rockchip/kylin/provision-device:provision-device
 
-# Must be defined at the end of the file
-$(call add_device_packages)
+# Default Keystore HAL
+DEVICE_PACKAGES += \
+	keystore.default \
+	bootctrl.default
 
 # TODO: Install kylin-specific config file for weaved.
 # PRODUCT_COPY_FILES += \
 #  device/rockchip/kylin/base_product/weaved.conf:system/etc/weaved/weaved.conf
+
+# Must be defined at the end of the file
+$(call add_device_packages)

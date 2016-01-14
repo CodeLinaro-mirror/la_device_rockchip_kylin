@@ -30,7 +30,7 @@ BOARD_KERNEL_CMDLINE := console=ttyS2,115200n8 androidboot.console=ttyS2 android
 TARGET_KERNEL_ARCH := $(TARGET_ARCH)
 TARGET_KERNEL_SRC := hardware/bsp/kernel/common/v4.1
 TARGET_KERNEL_DEFCONFIG := rk3036_kylin_defconfig
-TARGET_KERNEL_CONFIGS := device/rockchip/kylin/soc/soc.kconf
+TARGET_KERNEL_CONFIGS := $(PWD)/device/rockchip/kylin/soc/soc.kconf
 TARGET_KERNEL_DTB := rk3036-kylin.dtb
 TARGET_KERNEL_DTB_APPEND := true
 
