@@ -3,4 +3,4 @@
 # fastboot.  When the .img file is updated, you must add its hash and
 # the version number it reports to this file.
 
-aafaaed24d3efcc662d8c292937153b1f2b4443c RK3036_BOOTLOADER_V1
+7149518cc4bc050644400e758af2ad2e8225dfd0 RK3036_BOOTLOADER_V2
