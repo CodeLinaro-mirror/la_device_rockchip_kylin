@@ -41,6 +41,7 @@ PRODUCT_COPY_FILES += \
     device/rockchip/kylin/provision-device:provision-device
 
 DEVICE_PACKAGES += \
+    lights.$(TARGET_BOARD_PLATFORM) \
     bootctrl.$(TARGET_BOARD_PLATFORM)
 
 # Default Keystore HAL
