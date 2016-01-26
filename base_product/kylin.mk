@@ -14,13 +14,18 @@
 # limitations under the License.
 #
 
-$(call inherit-product, device/generic/brillo/brillo_base.mk)
+include device/generic/brillo/brillo_base.mk
 
 PRODUCT_NAME := kylin
 PRODUCT_BRAND := Brillo
 PRODUCT_DEVICE := kylin
+PRODUCT_MANUFACTURER := Rockchip
+
+TARGET_BOARD_PLATFORM := rk3036
+TARGET_BOOTLOADER_BOARD_NAME := kylin
 
 # Clean up this.
+soc_vendor := rockchip
 soc_name := rk3036
 
 PRODUCT_COPY_FILES += \
