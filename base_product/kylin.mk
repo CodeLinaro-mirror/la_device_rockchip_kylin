@@ -24,13 +24,13 @@ PRODUCT_DEVICE := kylin
 soc_name := rk3036
 
 PRODUCT_COPY_FILES += \
-  device/rockchip/kylin/init.rk3036.rc:root/init.rk3036.rc \
-  system/core/rootdir/init.usb.rc:root/init.usb.rc \
-  system/core/rootdir/ueventd.rc:root/ueventd.rc \
-
-PRODUCT_COPY_FILES += \
-  device/rockchip/kylin/fstab:root/fstab.${soc_name} \
-  device/rockchip/kylin/provision-device:provision-device
+    device/rockchip/kylin/init.rk3036.rc:root/init.rk3036.rc \
+    system/core/rootdir/init.usb.rc:root/init.usb.rc \
+    system/core/rootdir/init.usb.configfs.rc:root/init.usb.configfs.rc \
+    device/rockchip/kylin/init.usb.rk3036.rc:root/init.usb.rk3036.rc \
+    system/core/rootdir/ueventd.rc:root/ueventd.rc \
+    device/rockchip/kylin/fstab:root/fstab.${soc_name} \
+    device/rockchip/kylin/provision-device:provision-device
 
 # Default Keystore HAL
 DEVICE_PACKAGES += \
