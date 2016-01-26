@@ -37,10 +37,12 @@ PRODUCT_COPY_FILES += \
     device/rockchip/kylin/fstab:root/fstab.${soc_name} \
     device/rockchip/kylin/provision-device:provision-device
 
+DEVICE_PACKAGES += \
+    bootctrl.$(TARGET_BOARD_PLATFORM)
+
 # Default Keystore HAL
 DEVICE_PACKAGES += \
-	keystore.default \
-	bootctrl.default
+    keystore.default \
 
 PRODUCT_COPY_FILES += \
   device/rockchip/kylin/base_product/weaved.conf:system/etc/weaved/weaved.conf
