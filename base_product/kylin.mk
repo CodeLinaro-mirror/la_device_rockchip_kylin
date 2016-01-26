@@ -30,6 +30,8 @@ soc_name := rk3036
 
 # Add audio support
 $(call add_peripheral, rockchip, audio/generic)
+# Add wifi controller
+$(call add_peripheral, rockchip, wifi/ap6212)
 
 PRODUCT_COPY_FILES += \
     device/rockchip/kylin/init.rk3036.rc:root/init.rk3036.rc \
