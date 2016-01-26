@@ -37,9 +37,8 @@ DEVICE_PACKAGES += \
 	keystore.default \
 	bootctrl.default
 
-# TODO: Install kylin-specific config file for weaved.
-# PRODUCT_COPY_FILES += \
-#  device/rockchip/kylin/base_product/weaved.conf:system/etc/weaved/weaved.conf
+PRODUCT_COPY_FILES += \
+  device/rockchip/kylin/base_product/weaved.conf:system/etc/weaved/weaved.conf
 
 # Must be defined at the end of the file
 $(call add_device_packages)
