@@ -3,11 +3,9 @@
 OS=${ANDROID_PROVISION_OS_PARTITIONS:-${ANDROID_PRODUCT_OUT}}
 VENDOR=${ANDROID_PROVISION_VENDOR_PARTITIONS:-${ANDROID_BUILD_TOP}/vendor/bsp/rockchip/device/kylin/}
 
-# TODO(leozwang): Add the following back
-#  flash gpt ${VENDOR}/partitions/partition-tables.bin \
-#  flash loader ${VENDOR}/vendor_partitions/bootloader.bin \
-
 fastboot \
+  flash gpt ${VENDOR}/partitions/partition-tables.bin \
+  flash loader ${VENDOR}/vendor_partitions/bootloader.bin \
   flash boot_a ${OS}/boot.img \
   flash system_a ${OS}/system.img \
   set_active _a \
