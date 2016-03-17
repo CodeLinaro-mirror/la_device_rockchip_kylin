@@ -34,7 +34,7 @@ else
 TARGET_KERNEL_SRC := hardware/bsp/kernel/common/v4.1
 endif
 TARGET_KERNEL_DEFCONFIG := rk3036_kylin_defconfig
-TARGET_KERNEL_CONFIGS := $(PWD)/device/rockchip/kylin/soc/soc.kconf
+TARGET_KERNEL_CONFIGS := $(TARGET_KERNEL_CONFIGS) $(PWD)/device/rockchip/kylin/soc/soc.kconf
 TARGET_KERNEL_DTB := rk3036-kylin.dtb
 TARGET_KERNEL_DTB_APPEND := true
 
