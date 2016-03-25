@@ -24,7 +24,7 @@ TARGET_CPU_ABI2 := armeabi
 TARGET_NO_BOOTLOADER := false
 TARGET_NO_KERNEL := false
 
-BOARD_KERNEL_CMDLINE := console=ttyS2,115200n8 androidboot.console=ttyS2 androidboot.hardware=rk3036 earlyprintk selinux=enforcing
+BOARD_KERNEL_CMDLINE := console=ttyS2,115200n8 androidboot.console=ttyS2 androidboot.hardware=rk3036 earlyprintk androidboot.selinux=enforcing
 
 # Set up the local kernel.
 TARGET_KERNEL_ARCH := $(TARGET_ARCH)
